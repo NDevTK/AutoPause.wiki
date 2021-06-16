@@ -16,3 +16,7 @@
 
 # WindowScript.js
 When a HTMLMediaElement gets played and it does not exist in the DOM add it to a hidden head div and remove it on pause.
+
+# Security
+CSP: `"default-src 'none'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests; block-all-mixed-content"`  
+All permissions are optional and should always be requested by the user in the options page.
