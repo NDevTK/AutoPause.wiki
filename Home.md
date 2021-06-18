@@ -5,7 +5,7 @@
 * If theirs a play event from the active, last active with media or the mediaPlaying tab or its trusted,
   Then make the tab top priority and if its audible pause all other media.
 * If theirs a pause event from the mediaPlaying tab send a play message to the last played tab.
-* If a tab is muted and inactive pause the tab.
+* If a tab is muted and hidden pause the tab.
 * If theirs no message from the content script and a tab is audible there maybe no permission so disable automatic resume.
 
 # ContentScript.js
