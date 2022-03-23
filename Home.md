@@ -7,6 +7,7 @@
 * If theirs a pause event from the mediaPlaying tab send a play message to the last played tab.
 * If a tab is muted and hidden pause. (Not enabled by default as media could be visible in native UI) 
 * If theirs no message from the content script and a tab is audible there maybe no permission so disable automatic resume.
+* If nopermission mode discard tabs instead of pause including otherTabs.
 
 # ContentScript.js
 * Keep track of the tab state as to not send messages repeatably.
