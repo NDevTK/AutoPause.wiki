@@ -23,4 +23,4 @@ CSP: `"default-src 'none'; script-src 'self'; frame-ancestors 'none'; form-actio
 All permissions are optional and should always be requested by the user in the options page.
 
 # Development builds
-https://github.com/NDevTK/AutoPause/actions/workflows/builds.yml?query=branch%3Adevelopment
+https://github.com/NDevTK/AutoPause/actions/workflows/builds.yml
