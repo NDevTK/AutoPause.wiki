@@ -1,5 +1,4 @@
 **Welcome to the AutoPause wiki!**  
-[![Extension icon](../icon.png)](https://addons.mozilla.org/en-US/firefox/addon/autopause/)
 
 # background.js
 * If theirs a play event from the active, last active with media or the mediaPlaying tab or its trusted,
