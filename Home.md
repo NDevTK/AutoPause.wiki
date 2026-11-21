@@ -2,9 +2,10 @@
 
 Developer documentation — how the extension works internally (background state
 machine, content scripts, pause mechanism, security model) — lives in the
-repository so it stays in sync with the code and the test suite:
+code so it stays in sync with the code and the test suite.
 
-https://github.com/NDevTK/AutoPause/blob/main/ARCHITECTURE.md
+# Test suite
+https://github.com/NDevTK/AutoPause/tree/main/tests
 
 # Development builds
 https://github.com/NDevTK/AutoPause/actions/workflows/builds.yml
